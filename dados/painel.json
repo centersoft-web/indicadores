@@ -1,19 +1,19 @@
 {
   "app": "Brasil em Dados",
   "version": 6,
-  "exportedAt": "2026-12-25T22:44:01-03:00",
+  "exportedAt": "2026-12-28T13:37:16-03:00",
   "meta": {
     "usd": {
-      "reference": "24/12/2026",
-      "consultedAt": "2026-12-25T22:43:02-03:00"
+      "reference": "28/12/2026",
+      "consultedAt": "2026-12-28T13:36:49-03:00"
     },
     "selic": {
       "reference": "27/01/2027",
-      "consultedAt": "2026-12-25T22:43:02-03:00"
+      "consultedAt": "2026-12-28T13:36:49-03:00"
     },
     "cdi": {
-      "reference": "23/12/2026",
-      "consultedAt": "2026-12-25T22:43:03-03:00"
+      "reference": "24/12/2026",
+      "consultedAt": "2026-12-28T13:36:49-03:00"
     },
     "tr": {
       "reference": "01/12/2026",
@@ -21,27 +21,27 @@
     },
     "ipca": {
       "reference": "novembro 2026",
-      "consultedAt": "2026-12-25T15:58:13-03:00"
+      "consultedAt": "2026-12-28T13:37:02-03:00"
     },
     "ipca12": {
       "reference": "novembro 2026",
-      "consultedAt": "2026-12-25T15:58:13-03:00"
+      "consultedAt": "2026-12-28T13:37:04-03:00"
     },
     "unemp": {
       "reference": "ago-set-out 2026",
-      "consultedAt": "2026-12-25T15:58:13-03:00"
+      "consultedAt": "2026-12-28T13:37:05-03:00"
     },
     "employed": {
       "reference": "ago-set-out 2026",
-      "consultedAt": "2026-12-25T15:58:14-03:00"
+      "consultedAt": "2026-12-28T13:37:05-03:00"
     },
     "population": {
       "reference": "2026",
-      "consultedAt": "2026-12-25T15:58:14-03:00"
+      "consultedAt": "2026-12-28T13:37:06-03:00"
     },
     "usdPtax": {
-      "reference": "24/12/2026",
-      "consultedAt": "2026-12-25T22:43:52-03:00"
+      "reference": "28/12/2026",
+      "consultedAt": "2026-12-28T13:37:06-03:00"
     },
     "treasury": {
       "reference": "Tesouro Prefixado 2029 / Tesouro IPCA+ 2032",
@@ -57,23 +57,19 @@
     },
     "igpm": {
       "reference": "01/11/2026",
-      "consultedAt": "2026-12-25T22:43:04-03:00"
+      "consultedAt": "2026-12-28T13:37:00-03:00"
     },
     "usdCommercial": {
-      "reference": "2026-12-24 09:30:30",
-      "consultedAt": "2026-12-25T22:43:01-03:00"
+      "reference": "2026-12-28 13:30:00",
+      "consultedAt": "2026-12-28T13:36:48-03:00"
     },
     "eurCommercial": {
-      "reference": "2026-12-25 19:03:12",
-      "consultedAt": "2026-12-25T22:43:01-03:00"
+      "reference": "2026-12-28 13:35:46",
+      "consultedAt": "2026-12-28T13:36:48-03:00"
     }
   },
   "state": {
     "usd": [
-      {
-        "label": "27/11/2026",
-        "value": 5.5424
-      },
       {
         "label": "30/11/2026",
         "value": 5.5495
@@ -149,6 +145,10 @@
       {
         "label": "24/12/2026",
         "value": 5.6772
+      },
+      {
+        "label": "28/12/2026",
+        "value": 5.6685
       }
     ],
     "selic": [
@@ -235,7 +235,7 @@
     ],
     "cdi": [
       {
-        "label": "23/12/2026",
+        "label": "24/12/2026",
         "value": 0.050788
       }
     ],
@@ -505,11 +505,6 @@
     ],
     "usdPtax": [
       {
-        "label": "11/12/2026",
-        "dateTime": "2026-12-11 13:09:20.232493",
-        "value": 5.7401
-      },
-      {
         "label": "14/12/2026",
         "dateTime": "2026-12-14 13:02:24.838967",
         "value": 5.768
@@ -553,6 +548,11 @@
         "label": "24/12/2026",
         "dateTime": "2026-12-24 11:08:38.123437",
         "value": 5.6772
+      },
+      {
+        "label": "28/12/2026",
+        "dateTime": "2026-12-28 13:04:12.124766",
+        "value": 5.6685
       }
     ],
     "treasury": {
@@ -630,35 +630,31 @@
     ],
     "usdCommercial": [
       {
-        "label": "2026-12-24 09:30:30",
-        "dateTime": "2026-12-24 09:30:30",
-        "value": 5.6487,
-        "bid": 5.6487,
-        "ask": 5.6497,
-        "high": 5.656,
-        "low": 5.6453,
-        "pctChange": 0.060229
+        "label": "2026-12-28 13:30:00",
+        "dateTime": "2026-12-28 13:30:00",
+        "value": 5.6746,
+        "bid": 5.6746,
+        "ask": 5.6766,
+        "high": 5.686,
+        "low": 5.6482,
+        "pctChange": 0.458508
       }
     ],
     "eurCommercial": [
       {
-        "label": "2026-12-25 19:03:12",
-        "dateTime": "2026-12-25 19:03:12",
-        "value": 6.0628,
-        "bid": 6.0628,
-        "ask": 6.0648,
-        "high": 6.063,
-        "low": 6.0428,
-        "pctChange": 0.274556
+        "label": "2026-12-28 13:35:46",
+        "dateTime": "2026-12-28 13:35:46",
+        "value": 6.0556,
+        "bid": 6.0556,
+        "ask": 6.0576,
+        "high": 6.0674,
+        "low": 6.0276,
+        "pctChange": 0.201876
       }
     ]
   },
   "errors": [
-    "ipca: HTTP Error 403: Forbidden",
-    "ipca12: HTTP Error 403: Forbidden",
-    "unemp: HTTP Error 403: Forbidden",
-    "employed: HTTP Error 403: Forbidden",
-    "population: HTTP Error 403: Forbidden",
+    "tr: HTTP Error 304: Not Modified",
     "treasury: HTTP Error 403: Forbidden",
     "ibov: tabela diária do Ibovespa não encontrada"
   ]
